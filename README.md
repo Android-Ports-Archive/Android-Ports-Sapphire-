@@ -22,7 +22,8 @@ Welcome to the official GitHub archive for **Android Ports |Sapphire|**. Here yo
 
 | ROM | Android Version | Maintainer | Status | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **/e/OS** | v4.2 (Android 16) | Community / Unofficial | Active | [View Release](#) |
+| **/e/OS** | v4.2 (Android 16) | Community / Unofficial | Active | [View Release](https://github.com/Android-Ports-Archive/Android-Ports-Sapphire-/releases/tag/e%2Fos) |
+| **/e/OS** | v4.3 (Android 16) | Community / Unofficial | Active | [View Release](https://github.com/Android-Ports-Archive/Android-Ports-Sapphire-/releases/tag/eos_4.3) |
 
 ---
 
